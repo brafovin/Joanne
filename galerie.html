@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bildergalerie – Meerestiere</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">🌊 Meerestiere</a>
+      <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="tiere.html">Meerestiere</a></li>
+          <li><a href="lebensraeume.html">Lebensräume</a></li>
+          <li><a href="meeresschutz.html">Meeresschutz</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="galerie.html" class="active">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>📸 Bildergalerie</h1>
+      <p>Tauche ein in die bunte Welt der Meerestiere</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">Alle</button>
+        <button class="filter-btn" data-filter="fisch">Fische</button>
+        <button class="filter-btn" data-filter="saeugetier">Säugetiere</button>
+        <button class="filter-btn" data-filter="wirbellos">Wirbellose</button>
+        <button class="filter-btn" data-filter="lebensraum">Lebensräume</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <div class="gallery-item" data-category="fisch" data-title="Clownfisch" data-desc="Ein Clownfisch versteckt sich in der schützenden Seeanemone – ein klassisches Bild aus dem Korallenriff.">
+          <div class="gallery-emoji-card orange-bg">
+            <span class="gallery-big-emoji">🐠</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Clownfisch</h4>
+            <p>Lebhafter Bewohner der Korallenriffe</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="fisch" data-title="Weißer Hai" data-desc="Der Weiße Hai – einer der bekanntesten und am meisten gefürchteten Raubfische der Welt.">
+          <div class="gallery-emoji-card blue-bg">
+            <span class="gallery-big-emoji">🦈</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Weißer Hai</h4>
+            <p>Apex-Räuber der Ozeane</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="fisch" data-title="Kugelfisch" data-desc="Ein aufgeblasener Kugelfisch zeigt seine stachelige Schutzreaktion.">
+          <div class="gallery-emoji-card yellow-bg">
+            <span class="gallery-big-emoji">🐡</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Kugelfisch</h4>
+            <p>Meister der Verteidigung</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="saeugetier" data-title="Delfin" data-desc="Delfine sind hochsoziale Tiere, die in Gruppen – sogenannten Schulen – durch die Ozeane reisen.">
+          <div class="gallery-emoji-card teal-bg">
+            <span class="gallery-big-emoji">🐬</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Delfin</h4>
+            <p>Intelligenter Ozeanbewohner</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="saeugetier" data-title="Blauwal" data-desc="Der Blauwal – das größte Tier, das je auf der Erde gelebt hat. Sein Körper ist bis zu 33 Meter lang.">
+          <div class="gallery-emoji-card navy-bg">
+            <span class="gallery-big-emoji">🐋</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Blauwal</h4>
+            <p>Größtes Tier der Erde</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="saeugetier" data-title="Seehund" data-desc="Ein Seehund ruht auf einem Felsen – typisches Bild aus der Nordsee.">
+          <div class="gallery-emoji-card gray-bg">
+            <span class="gallery-big-emoji">🦭</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Seehund</h4>
+            <p>Liebling der Nordseeküste</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="wirbellos" data-title="Krake" data-desc="Ein Oktopus zeigt die faszinierende Fähigkeit, Farbe und Textur seiner Haut blitzschnell zu verändern.">
+          <div class="gallery-emoji-card purple-bg">
+            <span class="gallery-big-emoji">🐙</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Krake</h4>
+            <p>Meister der Tarnung</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="wirbellos" data-title="Qualle" data-desc="Eine leuchtende Qualle treibt durch das dunkle Meerwasser – ein faszinierendes Bild der Biolumineszenz.">
+          <div class="gallery-emoji-card pink-bg">
+            <span class="gallery-big-emoji">🪼</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Qualle</h4>
+            <p>Leuchtendes Meereslebewesen</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="wirbellos" data-title="Krabbe" data-desc="Eine Krabbe am Meeresgrund – bereit, seitwärts zu entkommen.">
+          <div class="gallery-emoji-card red-bg">
+            <span class="gallery-big-emoji">🦀</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Krabbe</h4>
+            <p>Sideway-Läuferin des Meeresbodens</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="wirbellos" data-title="Seestern" data-desc="Ein Seestern am Meeresboden – ein ikonisches Meerestier.">
+          <div class="gallery-emoji-card coral-bg">
+            <span class="gallery-big-emoji">⭐</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Seestern</h4>
+            <p>Stern des Meeresbodens</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="fisch" data-title="Meeresschildkröte" data-desc="Eine Meeresschildkröte gleitet elegant durch das türkisfarbene Wasser eines Korallenriffs.">
+          <div class="gallery-emoji-card green-bg">
+            <span class="gallery-big-emoji">🐢</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Meeresschildkröte</h4>
+            <p>Uralter Meeresreisender</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="lebensraum" data-title="Korallenriff" data-desc="Das bunte Korallenriff beherbergt unzählige Arten – der artenreichste Lebensraum im Meer.">
+          <div class="gallery-emoji-card multicolor-bg">
+            <span class="gallery-big-emoji">🪸</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Korallenriff</h4>
+            <p>Regenwald des Meeres</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="lebensraum" data-title="Tiefsee" data-desc="Die geheimnisvolle Tiefsee – dunkel, kalt und voller unbekannter Lebewesen.">
+          <div class="gallery-emoji-card dark-bg">
+            <span class="gallery-big-emoji">🌑</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Tiefsee</h4>
+            <p>Das unerforschte Dunkel</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="lebensraum" data-title="Polarregion" data-desc="Eisschollen in der Arktis – Heimat von Eisbären, Robben und Walen.">
+          <div class="gallery-emoji-card ice-bg">
+            <span class="gallery-big-emoji">🧊</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Polarregion</h4>
+            <p>Eisige Welt voller Leben</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="saeugetier" data-title="Buckelwal" data-desc="Ein Buckelwal springt aus dem Wasser – ein beeindruckendes Naturschauspiel.">
+          <div class="gallery-emoji-card ocean-bg">
+            <span class="gallery-big-emoji">🐳</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Buckelwal</h4>
+            <p>Sänger der Ozeane</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="wirbellos" data-title="Hummer" data-desc="Ein Hummer in seinem Versteck – einer der langlebigsten Bewohner der Meere.">
+          <div class="gallery-emoji-card salmon-bg">
+            <span class="gallery-big-emoji">🦞</span>
+          </div>
+          <div class="gallery-overlay">
+            <h4>Hummer</h4>
+            <p>Über 100 Jahre alt werden</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden">
+    <div class="lightbox-overlay" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <div id="lightboxEmoji" class="lightbox-emoji"></div>
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🌊 Meerestiere</h3>
+          <p>Eine Bildungswebsite über die faszinierende Welt der Ozeane und ihrer Bewohner.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="tiere.html">Meerestiere</a></li>
+            <li><a href="lebensraeume.html">Lebensräume</a></li>
+            <li><a href="meeresschutz.html">Meeresschutz</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Kontakt</h4>
+          <p>📧 info@meerestiere.de</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Meerestiere – Die Welt der Ozeane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/galerie.js"></script>
+</body>
+</html>

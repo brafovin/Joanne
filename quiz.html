@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz – Meerestiere</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">🌊 Meerestiere</a>
+      <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="tiere.html">Meerestiere</a></li>
+          <li><a href="lebensraeume.html">Lebensräume</a></li>
+          <li><a href="meeresschutz.html">Meeresschutz</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>🎯 Meerestiere-Quiz</h1>
+      <p>Teste dein Wissen über die Unterwasserwelt!</p>
+    </div>
+  </section>
+
+  <!-- WELCHES TIER BIN ICH SPIEL -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">🐾 Welches Meerestier bin ich?</h2>
+      <p class="section-subtitle">Lies die Hinweise und rate das gesuchte Tier!</p>
+      <div id="guessGame" class="guess-game">
+        <div class="guess-card">
+          <div class="guess-hints" id="guessHints">
+            <!-- filled by JS -->
+          </div>
+          <div class="guess-input-area">
+            <input type="text" id="guessInput" placeholder="Deine Antwort..." autocomplete="off" />
+            <button onclick="checkGuess()" class="btn btn-primary">Raten</button>
+          </div>
+          <div id="guessFeedback" class="guess-feedback hidden"></div>
+          <div class="guess-controls">
+            <button onclick="showNextHint()" class="btn btn-outline" id="nextHintBtn">Nächster Hinweis</button>
+            <button onclick="nextAnimal()" class="btn btn-outline">Nächstes Tier</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">❓ Wissens-Quiz</h2>
+      <p class="section-subtitle">10 Fragen über Meerestiere – wie viele schaffst du?</p>
+
+      <div id="quizContainer" class="quiz-container">
+        <div class="quiz-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span id="progressText">Frage 1 von 10</span>
+        </div>
+
+        <div id="quizQuestion" class="quiz-question-card">
+          <!-- filled by JS -->
+        </div>
+
+        <div id="quizResult" class="quiz-result hidden">
+          <!-- filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAKTEN SPEICHER -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">💡 Wusstest du das?</h2>
+      <div class="did-you-know-grid">
+        <div class="dyk-card">
+          <span class="dyk-emoji">🐙</span>
+          <p>Kraken sind so intelligent, dass sie Werkzeug benutzen – sie sammeln Kokosnussschalen als Schutzschild!</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🦈</span>
+          <p>Ein Hai verliert in seinem Leben bis zu <strong>50.000 Zähne</strong> – sie wachsen immer wieder nach.</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🐠</span>
+          <p>Der Clownfisch kann das Geschlecht wechseln – alle werden als Männchen geboren!</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🐋</span>
+          <p>Das Herz eines Blauwals ist so groß wie ein Kleinwagen und wiegt über 180 kg.</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🦞</span>
+          <p>Hummer altern biologisch kaum – ältere Exemplare sind oft sogar fruchtbarer als junge.</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🐬</span>
+          <p>Delfine haben Namen für sich selbst – jeder trägt einen einzigartigen Pfeifton.</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🪼</span>
+          <p>Die Unsterbliche Qualle (<em>Turritopsis dohrnii</em>) kann sich zurück in ihr Jugendstadium verwandeln.</p>
+        </div>
+        <div class="dyk-card">
+          <span class="dyk-emoji">🐡</span>
+          <p>Kugelfische sind so giftig, dass ein einziger Fisch 30 Menschen töten kann.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🌊 Meerestiere</h3>
+          <p>Eine Bildungswebsite über die faszinierende Welt der Ozeane und ihrer Bewohner.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="tiere.html">Meerestiere</a></li>
+            <li><a href="lebensraeume.html">Lebensräume</a></li>
+            <li><a href="meeresschutz.html">Meeresschutz</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Kontakt</h4>
+          <p>📧 info@meerestiere.de</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Meerestiere – Die Welt der Ozeane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

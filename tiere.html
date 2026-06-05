@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meerestiere – Arten und Steckbriefe</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">🌊 Meerestiere</a>
+      <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="tiere.html" class="active">Meerestiere</a></li>
+          <li><a href="lebensraeume.html">Lebensräume</a></li>
+          <li><a href="meeresschutz.html">Meeresschutz</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>🐠 Meerestiere</h1>
+      <p>Entdecke die faszinierende Vielfalt der Unterwasserwelt</p>
+    </div>
+  </section>
+
+  <!-- FILTER NAVIGATION -->
+  <section class="filter-nav-section">
+    <div class="container">
+      <div class="filter-nav">
+        <button class="filter-btn active" data-filter="all">Alle</button>
+        <button class="filter-btn" data-filter="fisch">🐠 Fische</button>
+        <button class="filter-btn" data-filter="saeugetier">🐬 Säugetiere</button>
+        <button class="filter-btn" data-filter="wirbellos">🦑 Wirbellose</button>
+        <button class="filter-btn" data-filter="schildkroete">🐢 Schildkröten</button>
+        <button class="filter-btn" data-filter="koralle">🪸 Korallen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FISCHE -->
+  <section class="section" id="fische">
+    <div class="container">
+      <h2 class="section-title category-heading">🐠 Fische</h2>
+      <p class="section-subtitle">Fische sind wechselwarme Wirbeltiere und die artenreichste Gruppe der Meerestiere.</p>
+      <div class="animals-grid">
+
+        <div class="animal-card" data-category="fisch">
+          <div class="animal-emoji-img">🐠</div>
+          <div class="animal-info">
+            <h3>Clownfisch</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Korallenriff</span>
+              <span class="tag tag-type">Fisch</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Amphiprioninae</em></td></tr>
+              <tr><td>📏 Größe</td><td>8–15 cm</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>ca. 250 g</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Algen, Zooplankton</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Indischer & Pazifischer Ozean</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Lebt in Symbiose mit Seeanemonen. Alle Clownfische werden männlich geboren und können das Geschlecht wechseln.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="fisch">
+          <div class="animal-emoji-img">🦈</div>
+          <div class="animal-info">
+            <h3>Weißer Hai</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Fisch</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Carcharodon carcharias</em></td></tr>
+              <tr><td>📏 Größe</td><td>4–6 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>700–2.200 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Robben, Fische, Delfine</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Weltweit in Küstengewässern</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Einer der effektivsten Raubtiere der Erde. Besitzt bis zu 300 Zähne in mehreren Reihen.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="fisch">
+          <div class="animal-emoji-img">🐡</div>
+          <div class="animal-info">
+            <h3>Kugelfisch</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Korallenriff</span>
+              <span class="tag tag-type">Fisch</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Tetraodontidae</em></td></tr>
+              <tr><td>📏 Größe</td><td>5–60 cm</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>0,1–13 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Algen, Muscheln, Weichtiere</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Tropische & subtropische Meere</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Kann sich bei Gefahr mit Wasser aufblasen und ist eines der giftigsten Tiere der Welt (Tetrodotoxin).</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="fisch">
+          <div class="animal-emoji-img">🐟</div>
+          <div class="animal-info">
+            <h3>Blauflossen-Thunfisch</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Fisch</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Thunnus thynnus</em></td></tr>
+              <tr><td>📏 Größe</td><td>bis 3 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 680 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Fische, Tintenfische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Atlantik, Mittelmeer</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Kann bis zu 70 km/h schwimmen und ist eines der schnellsten Meeresfische.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SÄUGETIERE -->
+  <section class="section bg-light" id="saeugetiere">
+    <div class="container">
+      <h2 class="section-title category-heading">🐬 Meeressäugetiere</h2>
+      <p class="section-subtitle">Wärmeblütig, luftatmend und hochintelligent – Säugetiere im Meer.</p>
+      <div class="animals-grid">
+
+        <div class="animal-card" data-category="saeugetier">
+          <div class="animal-emoji-img">🐬</div>
+          <div class="animal-info">
+            <h3>Großer Tümmler</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Säugetier</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Tursiops truncatus</em></td></tr>
+              <tr><td>📏 Größe</td><td>2–4 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>150–650 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Fische und Tintenfische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Ozeane weltweit</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Sehr intelligent, kommuniziert mit Klicklauten und Pfiffen. Schläft mit einer Gehirnhälfte.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="saeugetier">
+          <div class="animal-emoji-img">🐋</div>
+          <div class="animal-info">
+            <h3>Blauwal</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Säugetier</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Balaenoptera musculus</em></td></tr>
+              <tr><td>📏 Größe</td><td>24–33 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 200 Tonnen</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Krill</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Ozeane</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Das größte Tier, das je auf der Erde gelebt hat. Sein Herz ist so groß wie ein Auto.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="saeugetier">
+          <div class="animal-emoji-img">🦭</div>
+          <div class="animal-info">
+            <h3>Seehund</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Küstengebiete</span>
+              <span class="tag tag-type">Säugetier</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Phoca vitulina</em></td></tr>
+              <tr><td>📏 Größe</td><td>1,2–1,9 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>55–170 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Fische, Krebse, Tintenfische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Nordatlantik, Nordsee</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Kann bis zu 28 Minuten tauchen und in Tiefen von 500 m vordringen.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="saeugetier">
+          <div class="animal-emoji-img">🐳</div>
+          <div class="animal-info">
+            <h3>Buckelwal</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Säugetier</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Megaptera novaeangliae</em></td></tr>
+              <tr><td>📏 Größe</td><td>12–16 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>25–40 Tonnen</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Krill, kleine Fische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Ozeane</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Bekannt für seine komplexen Gesänge, die bis zu 20 Minuten dauern und tausende Kilometer weit zu hören sind.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WIRBELLOSE -->
+  <section class="section" id="wirbellose">
+    <div class="container">
+      <h2 class="section-title category-heading">🦑 Wirbellose Tiere</h2>
+      <p class="section-subtitle">Ohne Wirbelsäule, aber voll faszinierend – die artenreichste Gruppe im Meer.</p>
+      <div class="animals-grid">
+
+        <div class="animal-card" data-category="wirbellos">
+          <div class="animal-emoji-img">🪼</div>
+          <div class="animal-info">
+            <h3>Qualle</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Wirbellos</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Medusozoa</em></td></tr>
+              <tr><td>📏 Größe</td><td>1 cm – 2 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 200 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Plankton, kleine Fische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Ozeane</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Bestehen zu 95 % aus Wasser. Manche Arten sind fast vollständig durchsichtig und können leuchten.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="wirbellos">
+          <div class="animal-emoji-img">🐙</div>
+          <div class="animal-info">
+            <h3>Gemeiner Krake</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Korallenriff</span>
+              <span class="tag tag-type">Wirbellos</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Octopus vulgaris</em></td></tr>
+              <tr><td>📏 Größe</td><td>30 cm – 1 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>3–10 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Krebse, Muscheln, Fische</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Warm- & Kaltmeere weltweit</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Hat drei Herzen, blaues Blut, acht Arme mit Saugnäpfen und kann Farbe und Textur blitzschnell wechseln.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="wirbellos">
+          <div class="animal-emoji-img">🦀</div>
+          <div class="animal-info">
+            <h3>Krabbe</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Küstengebiete</span>
+              <span class="tag tag-type">Wirbellos</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Brachyura</em></td></tr>
+              <tr><td>📏 Größe</td><td>1 cm – 40 cm</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 18 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Algen, Muscheln, organisches Material</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Meere, auch Süßwasser</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Krabben können seitwärts laufen und bei Bedarf einen Arm regenerieren.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="wirbellos">
+          <div class="animal-emoji-img">🦞</div>
+          <div class="animal-info">
+            <h3>Hummer</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Küstengebiete</span>
+              <span class="tag tag-type">Wirbellos</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Homarus americanus</em></td></tr>
+              <tr><td>📏 Größe</td><td>bis 60 cm</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 20 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Fische, Muscheln, Würmer</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Nordatlantik</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Hummer können über 100 Jahre alt werden und zeigen kaum Anzeichen biologischen Alterns.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MEERESSCHILDKRÖTEN -->
+  <section class="section bg-light" id="schildkroeten">
+    <div class="container">
+      <h2 class="section-title category-heading">🐢 Meeresschildkröten</h2>
+      <p class="section-subtitle">Uralte Überlebenskünstler – seit über 100 Millionen Jahren im Meer.</p>
+      <div class="animals-grid">
+
+        <div class="animal-card" data-category="schildkroete">
+          <div class="animal-emoji-img">🐢</div>
+          <div class="animal-info">
+            <h3>Grüne Meeresschildkröte</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Korallenriff</span>
+              <span class="tag tag-type">Schildkröte</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Chelonia mydas</em></td></tr>
+              <tr><td>📏 Größe</td><td>bis 1,5 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>68–190 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Seegras, Algen</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Tropische & subtropische Meere</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Kehrt zum Laichen immer an den Strand zurück, wo sie selbst geschlüpft ist – manchmal nach tausenden Kilometern.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="schildkroete">
+          <div class="animal-emoji-img">🐢</div>
+          <div class="animal-info">
+            <h3>Lederschildkröte</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Offener Ozean</span>
+              <span class="tag tag-type">Schildkröte</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Dermochelys coriacea</em></td></tr>
+              <tr><td>📏 Größe</td><td>bis 2,5 m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>250–700 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Quallen</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Ozeane</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Größte Schildkrötenart der Welt. Kann bis zu 1.200 m tief tauchen und schwimmt tausende Kilometer weit.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KORALLEN & SEESTERNE -->
+  <section class="section" id="korallen">
+    <div class="container">
+      <h2 class="section-title category-heading">🪸 Korallen & Seesterne</h2>
+      <p class="section-subtitle">Die Baumeister und Wächter der Korallenriffe.</p>
+      <div class="animals-grid">
+
+        <div class="animal-card" data-category="koralle">
+          <div class="animal-emoji-img">🪸</div>
+          <div class="animal-info">
+            <h3>Steinkoralle</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Korallenriff</span>
+              <span class="tag tag-type">Koralle</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Scleractinia</em></td></tr>
+              <tr><td>📏 Größe</td><td>einige mm bis mehrere m</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>variiert</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Plankton, Zooxanthellen</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Tropische Meere</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Korallen sind eigentlich Tiere! Sie bilden Riffe, die nur 0,1 % des Meeresbodens bedecken, aber 25 % aller Meeresarten beherbergen.</p>
+          </div>
+        </div>
+
+        <div class="animal-card" data-category="koralle">
+          <div class="animal-emoji-img">⭐</div>
+          <div class="animal-info">
+            <h3>Seestern</h3>
+            <div class="animal-tags">
+              <span class="tag tag-habitat">Küstengebiete</span>
+              <span class="tag tag-type">Wirbellos</span>
+            </div>
+            <table class="steckbrief-table">
+              <tr><td>🔬 Wiss. Name</td><td><em>Asteroidea</em></td></tr>
+              <tr><td>📏 Größe</td><td>5–60 cm</td></tr>
+              <tr><td>⚖️ Gewicht</td><td>bis 6 kg</td></tr>
+              <tr><td>🍽️ Nahrung</td><td>Muscheln, Schnecken, organisches Material</td></tr>
+              <tr><td>🌍 Lebensraum</td><td>Alle Meere, Felsboden & Sand</td></tr>
+            </table>
+            <p class="besonderheit">⭐ Seesterne können abgetrennte Arme vollständig regenerieren. Manche Arten haben sogar 40 Arme.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🌊 Meerestiere</h3>
+          <p>Eine Bildungswebsite über die faszinierende Welt der Ozeane und ihrer Bewohner.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="tiere.html">Meerestiere</a></li>
+            <li><a href="lebensraeume.html">Lebensräume</a></li>
+            <li><a href="meeresschutz.html">Meeresschutz</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Kontakt</h4>
+          <p>📧 info@meerestiere.de</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Meerestiere – Die Welt der Ozeane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/filter.js"></script>
+</body>
+</html>
