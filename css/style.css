@@ -790,6 +790,23 @@ h3 { font-size: 1.2rem; }
   opacity: 0.6;
 }
 
+/* === ANIMAL PHOTO CARDS === */
+.animal-photo-img {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+.animal-photo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.animal-card:hover .animal-photo-img img {
+  transform: scale(1.06);
+}
+
 /* === UTILITY === */
 .hidden { display: none !important; }
 
