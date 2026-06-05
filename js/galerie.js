@@ -20,14 +20,10 @@ document.querySelectorAll('.gallery-item').forEach(item => {
   item.addEventListener('click', () => {
     const title = item.dataset.title;
     const desc = item.dataset.desc;
-    const photoEl = item.querySelector('.gallery-photo');
-    const photoSrc = photoEl ? photoEl.src : '';
+    const emojiEl = item.querySelector('.gallery-big-emoji');
+    const emoji = emojiEl ? emojiEl.textContent : '🌊';
 
-    const lbPhoto = document.getElementById('lightboxPhoto');
-    if (lbPhoto && photoSrc) {
-      lbPhoto.src = photoSrc.replace('w=500', 'w=900');
-      lbPhoto.alt = title;
-    }
+    document.getElementById('lightboxEmoji').textContent = emoji;
     document.getElementById('lightboxTitle').textContent = title;
     document.getElementById('lightboxDesc').textContent = desc;
     document.getElementById('lightbox').classList.remove('hidden');
